@@ -1,0 +1,1491 @@
+[
+  {
+    "id": 1,
+    "title": "Deep Survival",
+    "subtitle": "True Stories of Miraculous Endurance and Sudden Death",
+    "author": "Laurence Gonzales",
+    "narrator": "Stefan Rudnicki",
+    "duration": "10h 29m",
+    "durationMinutes": 629,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Psychology & Human Behavior",
+      "Adventure & Exploration"
+    ],
+    "type": "Educational Deep Dive",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Expand my knowledge",
+      "Experience an adventure"
+    ],
+    "tags": [
+      "Survival psychology",
+      "Decision-making",
+      "Human endurance",
+      "Risk",
+      "Wilderness"
+    ],
+    "description": "Laurence Gonzales works through real accidents and rescues to find out why some people keep their heads in a crisis while others, often the better equipped, make fatal mistakes.",
+    "listenWhen": "You want to understand what separates the people who make it out from the people who don't, through real stories and the psychology underneath them.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Deep-Survival-Audiobook/B002V1OBRE",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 2,
+    "title": "Bushcraft 101",
+    "subtitle": "A Field Guide to the Art of Wilderness Survival",
+    "author": "Dave Canterbury",
+    "narrator": "Travis Tonn",
+    "duration": "4h 40m",
+    "durationMinutes": 280,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Bushcraft",
+      "Shelter building",
+      "Fire starting",
+      "Knots & ropework",
+      "Camping"
+    ],
+    "description": "Dave Canterbury builds a backcountry skill set around his Five Cs of Survivability: cutting tools, cover, combustion, containers and cordage.",
+    "listenWhen": "You want the core bushcraft toolkit explained by someone who teaches it for a living.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Bushcraft-101-Audiobook/B07FYR7QGY",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 3,
+    "title": "Advanced Bushcraft",
+    "subtitle": "An Expert Field Guide to the Art of Wilderness Survival",
+    "author": "Dave Canterbury",
+    "narrator": "Travis Tonn",
+    "duration": "5h 19m",
+    "durationMinutes": 319,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Bushcraft",
+      "Primitive skills",
+      "Tracking",
+      "Shelter building",
+      "Living off the land"
+    ],
+    "description": "The follow-up to Bushcraft 101 goes past the basics into staying out longer with little or no gear, including tracking and deeper woodcraft.",
+    "listenWhen": "You've got the fundamentals and want to know how the experts get by with less.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Advanced-Bushcraft-Audiobook/1797114832",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 4,
+    "title": "How to Stay Alive in the Woods",
+    "subtitle": "A Complete Guide to Food, Shelter and Self-Preservation Anywhere",
+    "author": "Bradford Angier",
+    "narrator": "Matthew Boston",
+    "duration": "8h 26m",
+    "durationMinutes": 506,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [
+      "Historical Account"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Living off the land",
+      "Foraging",
+      "Edible plants",
+      "Shelter building",
+      "Navigation"
+    ],
+    "description": "A 1956 classic from a lifelong woodsman, organized around four needs: sustenance, warmth, orientation and safety.",
+    "listenWhen": "You want an old-school, comprehensive survival manual from the generation that wrote the rules.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/How-to-Stay-Alive-in-the-Woods-Audiobook/B07B6GHFMV",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 5,
+    "title": "The Lost Art of Reading Nature's Signs",
+    "subtitle": "",
+    "author": "Tristan Gooley",
+    "narrator": "Jeff Harding",
+    "duration": "12h 25m",
+    "durationMinutes": 745,
+    "genre": "Outdoor Living",
+    "secondaryGenres": [
+      "Nature & Ecology"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [
+      "Educational Deep Dive"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill",
+      "Expand my knowledge"
+    ],
+    "tags": [
+      "Navigation",
+      "Hiking",
+      "Weather signs",
+      "Reading the land"
+    ],
+    "description": "Hundreds of clues from the land, sky, trees, plants and animals that tell you direction, weather and what's around the next ridge.",
+    "listenWhen": "You want every hike to turn into a puzzle you can actually read.",
+    "listeningSuitability": [
+      "Visual Reference Helpful"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Lost-Art-of-Reading-Natures-Signs-Audiobook/0655613706",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 6,
+    "title": "The Natural Navigator",
+    "subtitle": "",
+    "author": "Tristan Gooley",
+    "narrator": "Tristan Gooley",
+    "duration": "6h 14m",
+    "durationMinutes": 374,
+    "genre": "Outdoor Living",
+    "secondaryGenres": [
+      "Nature & Ecology",
+      "History"
+    ],
+    "type": "Educational Deep Dive",
+    "secondaryTypes": [
+      "Practical Guide"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Expand my knowledge",
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Navigation",
+      "Hiking",
+      "Reading the land"
+    ],
+    "description": "Gooley mixes science, history and folklore to show how people found their way by sun, stars, plants and water long before GPS.",
+    "listenWhen": "You want the story behind wilderness navigation as much as the technique.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Natural-Navigator-Audiobook/0655613676",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 7,
+    "title": "Endurance",
+    "subtitle": "Shackleton's Incredible Voyage",
+    "author": "Alfred Lansing",
+    "narrator": "Simon Prebble",
+    "duration": "10h 21m",
+    "durationMinutes": 621,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "Wilderness & Survival",
+      "History"
+    ],
+    "type": "True Story",
+    "secondaryTypes": [
+      "Historical Account"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Human endurance",
+      "Isolation",
+      "Leadership",
+      "Antarctica",
+      "Expedition"
+    ],
+    "description": "Shackleton's ship is crushed by Antarctic ice in 1915, and 28 men spend nearly two years fighting their way home across ice floes, open ocean and unmapped mountains.",
+    "listenWhen": "You're in the mood for what might be the greatest survival story ever told.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Unabridged edition. Audible also sells a shorter abridged version read by Tim Pigott-Smith.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Endurance-Audiobook/B002V9ZA6C",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 8,
+    "title": "The Stranger in the Woods",
+    "subtitle": "The Extraordinary Story of the Last True Hermit",
+    "author": "Michael Finkel",
+    "narrator": "Mark Bramhall",
+    "duration": "6h 19m",
+    "durationMinutes": 379,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "True Story",
+    "secondaryTypes": [
+      "Investigative Documentary"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure",
+      "Expand my knowledge"
+    ],
+    "tags": [
+      "Isolation",
+      "Solitude",
+      "Living off the land",
+      "Maine woods"
+    ],
+    "description": "Christopher Knight walked into the Maine woods at 20 and lived alone for 27 years, surviving brutal winters partly by raiding nearby cabins, until his arrest.",
+    "listenWhen": "You've been thinking about what it would really take to disappear into the woods for good.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Stranger-in-the-Woods-Audiobook/B01MY7VUEL",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 9,
+    "title": "Into the Wild",
+    "subtitle": "",
+    "author": "Jon Krakauer",
+    "narrator": "Philip Franklin",
+    "duration": "7h 5m",
+    "durationMinutes": 425,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "Wilderness & Survival",
+      "Psychology & Human Behavior"
+    ],
+    "type": "Investigative Documentary",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure"
+    ],
+    "tags": [
+      "Isolation",
+      "Alaska",
+      "Wilderness",
+      "Risk"
+    ],
+    "description": "Krakauer retraces Chris McCandless's path from giving away his savings to walking alone into the Alaskan bush, and asks what drove him there.",
+    "listenWhen": "You want a story that makes you argue with yourself about freedom, preparation and risk.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Into-the-Wild-Audiobook/B002V1NYEK",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 10,
+    "title": "Into Thin Air",
+    "subtitle": "A Personal Account of the Mt. Everest Disaster",
+    "author": "Jon Krakauer",
+    "narrator": "Philip Franklin",
+    "duration": "9h 8m",
+    "durationMinutes": 548,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "Wilderness & Survival"
+    ],
+    "type": "Personal Memoir",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure"
+    ],
+    "tags": [
+      "Mountaineering",
+      "Human endurance",
+      "Decision-making",
+      "Risk"
+    ],
+    "description": "Krakauer was on Everest in May 1996 when a storm hit the summit teams. His firsthand account of the deadliest season on the mountain to that point.",
+    "listenWhen": "You want to be right there on the mountain when everything goes wrong.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Into-Thin-Air-Audiobook/B002V0QF9M",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 11,
+    "title": "The River of Doubt",
+    "subtitle": "Theodore Roosevelt's Darkest Journey",
+    "author": "Candice Millard",
+    "narrator": "Paul Michael",
+    "duration": "12h 17m",
+    "durationMinutes": 737,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "History",
+      "Wilderness & Survival"
+    ],
+    "type": "True Story",
+    "secondaryTypes": [
+      "Historical Account",
+      "Biography"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Expedition",
+      "Amazon rainforest",
+      "Human endurance",
+      "Leadership"
+    ],
+    "description": "After losing the 1912 election, Theodore Roosevelt sets out to map an uncharted Amazon river, and the jungle nearly kills him.",
+    "listenWhen": "You want a jungle expedition with real history and a former president in way over his head.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Unabridged edition. A shorter abridged version also exists.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-River-of-Doubt-Audiobook/B002UZKQJ8",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 12,
+    "title": "Adrift",
+    "subtitle": "76 Days Lost at Sea",
+    "author": "Steven Callahan",
+    "narrator": "Steven Callahan",
+    "duration": "6h 53m",
+    "durationMinutes": 413,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Adventure & Exploration"
+    ],
+    "type": "Personal Memoir",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure"
+    ],
+    "tags": [
+      "Sea survival",
+      "Isolation",
+      "Human endurance",
+      "Improvisation",
+      "Survival psychology"
+    ],
+    "description": "After his small sloop sinks in 1982, Callahan drifts 1,800 miles across the Atlantic in an inflatable raft, alone, for 76 days. He tells it himself.",
+    "listenWhen": "You want a real-life Alone, at sea, told by the man who lived it.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Adrift-Audiobook/B002V0QN4Y",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 13,
+    "title": "Alone on the Ice",
+    "subtitle": "The Greatest Survival Story in the History of Exploration",
+    "author": "David Roberts",
+    "narrator": "Matthew Brenher",
+    "duration": "11h 39m",
+    "durationMinutes": 699,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "Wilderness & Survival",
+      "History"
+    ],
+    "type": "True Story",
+    "secondaryTypes": [
+      "Historical Account"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Antarctica",
+      "Isolation",
+      "Human endurance",
+      "Expedition"
+    ],
+    "description": "In 1913 Douglas Mawson's two companions are dead, his supplies are gone down a crevasse, and he is still a hundred miles from base camp, alone.",
+    "listenWhen": "You've finished Endurance and want the polar survival story fewer people know.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Alone-on-the-Ice-Audiobook/B009PQI8R2",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 14,
+    "title": "The Wager",
+    "subtitle": "A Tale of Shipwreck, Mutiny and Murder",
+    "author": "David Grann",
+    "narrator": "Dion Graham, David Grann",
+    "duration": "8h 28m",
+    "durationMinutes": 508,
+    "genre": "Adventure & Exploration",
+    "secondaryGenres": [
+      "History",
+      "Wilderness & Survival"
+    ],
+    "type": "Historical Account",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Experience an adventure",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Shipwreck",
+      "Group psychology",
+      "Human endurance",
+      "Leadership"
+    ],
+    "description": "A British warship wrecks off Patagonia in 1741. The castaways splinter into factions, and the survivors who make it home tell stories that don't match.",
+    "listenWhen": "You want shipwreck survival with a mystery about who is telling the truth.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Wager-Audiobook/B0B9T9GJ5H",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 15,
+    "title": "The Road to Jonestown",
+    "subtitle": "Jim Jones and Peoples Temple",
+    "author": "Jeff Guinn",
+    "narrator": "George Newbern",
+    "duration": "17h 30m",
+    "durationMinutes": 1050,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [
+      "History",
+      "Psychology & Human Behavior"
+    ],
+    "type": "Investigative Documentary",
+    "secondaryTypes": [
+      "Biography"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Cult leaders",
+      "Religious cults",
+      "Coercive control",
+      "Group psychology"
+    ],
+    "description": "The full arc of Jim Jones, from a celebrated Indianapolis preacher to the leader of a Guyana compound, and how Peoples Temple kept its members as it turned.",
+    "listenWhen": "You want the definitive account of how a cult forms, grows and collapses.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Road-to-Jonestown-Audiobook/B06XDDCR76",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 16,
+    "title": "Going Clear",
+    "subtitle": "Scientology, Hollywood, and the Prison of Belief",
+    "author": "Lawrence Wright",
+    "narrator": "Morton Sellers",
+    "duration": "17h 24m",
+    "durationMinutes": 1044,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [
+      "History",
+      "Psychology & Human Behavior"
+    ],
+    "type": "Investigative Documentary",
+    "secondaryTypes": [
+      "Historical Account"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults"
+    ],
+    "tags": [
+      "Scientology",
+      "Former members",
+      "Coercive control",
+      "Cult leaders"
+    ],
+    "description": "A Pulitzer-winning reporter draws on about two hundred interviews with current and former members to trace Scientology from L. Ron Hubbard to today.",
+    "listenWhen": "You want a deeply reported look inside one of the most secretive organizations in America.",
+    "listeningSuitability": [
+      "Audio Friendly",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Going-Clear-Audiobook/B00AYKQNNY",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 17,
+    "title": "Cultish",
+    "subtitle": "The Language of Fanaticism",
+    "author": "Amanda Montell",
+    "narrator": "Ann Marie Gideon",
+    "duration": "8h 21m",
+    "durationMinutes": 501,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "Educational Deep Dive",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults",
+      "Expand my knowledge"
+    ],
+    "tags": [
+      "Group psychology",
+      "Coercive control",
+      "Manipulation",
+      "Language"
+    ],
+    "description": "A linguist looks at how groups from Jonestown and Scientology to fitness studios and online gurus use language to pull people in and keep them.",
+    "listenWhen": "You want to understand how cults actually work on people, not just the stories of what happened.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Cultish-Audiobook/0063097915",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 18,
+    "title": "The Sound of Gravel",
+    "subtitle": "A Memoir",
+    "author": "Ruth Wariner",
+    "narrator": "Ruth Wariner",
+    "duration": "9h 4m",
+    "durationMinutes": 544,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [],
+    "type": "Personal Memoir",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults"
+    ],
+    "tags": [
+      "Cult survivors",
+      "Polygamy",
+      "Isolated communities",
+      "Escaping cults"
+    ],
+    "description": "The 39th of her father's 42 children, Ruth Wariner grows up in a polygamist colony in rural Mexico. An often harrowing memoir, read by the author.",
+    "listenWhen": "You want the view from inside, from someone who was born into it and got out.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Sound-of-Gravel-Audiobook/B0182RA3WC",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 19,
+    "title": "Don't Call It a Cult",
+    "subtitle": "The Shocking Story of Keith Raniere and the Women of NXIVM",
+    "author": "Sarah Berman",
+    "narrator": "Ewa Wolniczek",
+    "duration": "10h 12m",
+    "durationMinutes": 612,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "Investigative Documentary",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults"
+    ],
+    "tags": [
+      "NXIVM",
+      "Cult leaders",
+      "Coercive control",
+      "Former members"
+    ],
+    "description": "An investigative journalist reconstructs how NXIVM recruited people with self-improvement courses and then trapped some of them in something far darker.",
+    "listenWhen": "You want to see how a modern cult disguised itself as a professional coaching program.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Dont-Call-It-a-Cult-Audiobook/1586423088",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 20,
+    "title": "Escape",
+    "subtitle": "",
+    "author": "Carolyn Jessop with Laura Palmer",
+    "narrator": "Ann Marie Lee",
+    "duration": "15h 53m",
+    "durationMinutes": 953,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [],
+    "type": "Personal Memoir",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults"
+    ],
+    "tags": [
+      "FLDS",
+      "Escaping cults",
+      "Cult survivors",
+      "Polygamy",
+      "Isolated communities"
+    ],
+    "description": "Raised in the FLDS and married off at 18 to a man three decades older, Carolyn Jessop flees in the middle of the night with her eight children.",
+    "listenWhen": "You want an escape story with real stakes, from inside one of America's most closed communities.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Unabridged edition. Audible also lists a much shorter abridged version.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Escape-Audiobook/B002V8L6ZW",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 21,
+    "title": "Unfollow",
+    "subtitle": "A Memoir of Loving and Leaving the Westboro Baptist Church",
+    "author": "Megan Phelps-Roper",
+    "narrator": "Megan Phelps-Roper",
+    "duration": "10h 17m",
+    "durationMinutes": 617,
+    "genre": "Cults & Fringe Communities",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "Personal Memoir",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Inside the world of cults"
+    ],
+    "tags": [
+      "Former members",
+      "Isolated communities",
+      "Group psychology",
+      "Escaping cults"
+    ],
+    "description": "The founder's granddaughter grew up picketing with the Westboro Baptist Church, until conversations with strangers online slowly changed her mind.",
+    "listenWhen": "You want to hear how someone thinks their way out of a closed belief system.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Unfollow-Audiobook/B07XC3C2FC",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 22,
+    "title": "Reminiscences of a Stock Operator",
+    "subtitle": "",
+    "author": "Edwin Lefèvre",
+    "narrator": "Rick Rohan",
+    "duration": "9h 52m",
+    "durationMinutes": 592,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "History"
+    ],
+    "type": "Biography",
+    "secondaryTypes": [
+      "Strategy & Analysis"
+    ],
+    "format": "Fictionalized Biography",
+    "moods": [
+      "Understand the markets",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Trading psychology",
+      "Successful investors",
+      "Market history",
+      "Speculation"
+    ],
+    "description": "A lightly fictionalized life of Jesse Livermore, the legendary early-1900s speculator, first published in 1923 and still passed between traders.",
+    "listenWhen": "You want trading wisdom wrapped in a story about one of the greatest speculators who ever lived.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Reminiscences-of-a-Stock-Operator-Audiobook/B002V5A3PE",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 23,
+    "title": "Market Wizards",
+    "subtitle": "Interviews with Top Traders",
+    "author": "Jack D. Schwager",
+    "narrator": "DJ Holte",
+    "duration": "14h 41m",
+    "durationMinutes": 881,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "Strategy & Analysis",
+    "secondaryTypes": [
+      "Educational Deep Dive"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets"
+    ],
+    "tags": [
+      "Trading psychology",
+      "Successful investors",
+      "Risk management",
+      "Trading strategies"
+    ],
+    "description": "Schwager interviews some of the most successful traders of the 1980s, including Paul Tudor Jones, Ed Seykota and Bruce Kovner, about how they think.",
+    "listenWhen": "You want to hear how great traders actually make decisions, in their own words.",
+    "listeningSuitability": [
+      "Audio Friendly",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Market-Wizards-Audiobook/B00BY9IUEY",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 24,
+    "title": "One Up on Wall Street",
+    "subtitle": "How to Use What You Already Know to Make Money in the Market",
+    "author": "Peter Lynch",
+    "narrator": "Fred Sanders",
+    "duration": "9h 46m",
+    "durationMinutes": 586,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [],
+    "type": "Strategy & Analysis",
+    "secondaryTypes": [
+      "Practical Guide"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets"
+    ],
+    "tags": [
+      "Stock market",
+      "Stock picking",
+      "Successful investors"
+    ],
+    "description": "The legendary Magellan Fund manager argues that ordinary investors can spot great companies in everyday life before Wall Street does.",
+    "listenWhen": "You want a famously readable stock-picking philosophy from one of the best fund managers ever.",
+    "listeningSuitability": [
+      "Audio Friendly",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Unabridged edition (2025). Audible also sells an older, 2-hour abridged version read by Peter Lynch.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/One-Up-on-Wall-Street-Audiobook/B0G3YVV795",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 25,
+    "title": "The Psychology of Money",
+    "subtitle": "Timeless Lessons on Wealth, Greed, and Happiness",
+    "author": "Morgan Housel",
+    "narrator": "Chris Hill",
+    "duration": "5h 48m",
+    "durationMinutes": 348,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "Psychology & Human Behavior"
+    ],
+    "type": "Educational Deep Dive",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets",
+      "Expand my knowledge"
+    ],
+    "tags": [
+      "Behavioral finance",
+      "Risk",
+      "Decision-making"
+    ],
+    "description": "Nineteen short stories about why people make the money decisions they do, and why behavior often matters more than intelligence.",
+    "listenWhen": "You want something short and sharp about how people really think about money.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Psychology-of-Money-Audiobook/B08D9TXF3H",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 26,
+    "title": "A Random Walk Down Wall Street",
+    "subtitle": "The Best Investment Guide That Money Can Buy (Completely Revised and Updated)",
+    "author": "Burton G. Malkiel",
+    "narrator": "George Guidall",
+    "duration": "13h 14m",
+    "durationMinutes": 794,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "History"
+    ],
+    "type": "Educational Deep Dive",
+    "secondaryTypes": [
+      "Strategy & Analysis"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets",
+      "Expand my knowledge"
+    ],
+    "tags": [
+      "Market history",
+      "Market cycles",
+      "Technical analysis",
+      "Index investing"
+    ],
+    "description": "A Princeton economist's classic on market bubbles, why most pickers lag the market, and what the evidence says about chart reading and fundamentals.",
+    "listenWhen": "You want the skeptic's case, so you can test every other trading strategy against it.",
+    "listeningSuitability": [
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Latest edition (2024). Older editions are also on Audible.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/A-Random-Walk-Down-Wall-Street-Completely-Revised-and-Updated-Audiobook/B0D6SYR46M",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 27,
+    "title": "The Man Who Solved the Market",
+    "subtitle": "How Jim Simons Launched the Quant Revolution",
+    "author": "Gregory Zuckerman",
+    "narrator": "Will Damron",
+    "duration": "10h 44m",
+    "durationMinutes": 644,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "Business & Success"
+    ],
+    "type": "Biography",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets"
+    ],
+    "tags": [
+      "Successful investors",
+      "Quant trading",
+      "Algorithms"
+    ],
+    "description": "How a codebreaker-turned-mathematician built Renaissance Technologies and its Medallion fund into arguably the most successful trading operation ever.",
+    "listenWhen": "You want to know how math and computers quietly took over Wall Street.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Man-Who-Solved-the-Market-Audiobook/0593148193",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 28,
+    "title": "When Genius Failed",
+    "subtitle": "The Rise and Fall of Long-Term Capital Management",
+    "author": "Roger Lowenstein",
+    "narrator": "Roger Lowenstein",
+    "duration": "9h 12m",
+    "durationMinutes": 552,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "History"
+    ],
+    "type": "Historical Account",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Economic crises",
+      "Risk management",
+      "Hedge funds",
+      "Leverage"
+    ],
+    "description": "A hedge fund run by Wall Street stars and Nobel laureates makes a fortune, then nearly takes down the financial system in 1998.",
+    "listenWhen": "You want a cautionary tale about what happens when brilliant people underestimate risk.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Audible lists this edition as abridged.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/When-Genius-Failed-Audiobook/B002V8OE06",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 29,
+    "title": "The Big Short",
+    "subtitle": "Inside the Doomsday Machine",
+    "author": "Michael Lewis",
+    "narrator": "Michael Lewis",
+    "duration": "9h 43m",
+    "durationMinutes": 583,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "History"
+    ],
+    "type": "Investigative Documentary",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Economic crises",
+      "2008 financial crisis",
+      "Contrarian investing"
+    ],
+    "description": "The handful of outsiders who saw the housing bubble coming, bet against it, and watched the rest of Wall Street refuse to believe them.",
+    "listenWhen": "You want the 2008 crash told like a heist movie.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Read by the author (2025 recording).",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Big-Short-Inside-the-Doomsday-Machine-Audiobook/B0FJTH21JS",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 30,
+    "title": "Liar's Poker",
+    "subtitle": "Rising Through the Wreckage on Wall Street",
+    "author": "Michael Lewis",
+    "narrator": "Michael Lewis",
+    "duration": "10h 16m",
+    "durationMinutes": 616,
+    "genre": "Investing & Financial Markets",
+    "secondaryGenres": [
+      "Business & Success",
+      "History"
+    ],
+    "type": "Personal Memoir",
+    "secondaryTypes": [
+      "True Story"
+    ],
+    "format": "Nonfiction",
+    "moods": [
+      "Understand the markets",
+      "Learn from the past"
+    ],
+    "tags": [
+      "Wall Street culture",
+      "Bond trading",
+      "Market history"
+    ],
+    "description": "Lewis's own story of joining Salomon Brothers in 1986 and rising to bond salesman during one of Wall Street's wildest eras.",
+    "listenWhen": "You want a funny, insider's view of 1980s Wall Street before you get to The Big Short.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Unabridged, read by the author.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Liars-Poker-Audiobook/B09R3X66PP",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 31,
+    "title": "SAS Survival Handbook, Third Edition",
+    "subtitle": "The Ultimate Guide to Surviving Anywhere",
+    "author": "John 'Lofty' Wiseman",
+    "narrator": "Colin Mace",
+    "duration": "10h 56m",
+    "durationMinutes": 656,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Shelter building",
+      "Fire starting",
+      "Water purification",
+      "Navigation",
+      "Emergency preparedness",
+      "Foraging"
+    ],
+    "description": "The classic survival manual from SAS legend John 'Lofty' Wiseman, updated in 2026, covering camp craft, food, water, navigation, first aid and rescue in every climate.",
+    "listenWhen": "You want the one comprehensive survival reference that everything else gets compared to.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Third Edition, released on Audible in October 2026. Audible also sells it split into shorter topic volumes.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/SAS-Survival-Handbook-Revised-Edition-Audiobook/B0GGM7Y4B7",
+    "featured": true,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 32,
+    "title": "Survive!",
+    "subtitle": "Essential Skills and Tactics to Get You Out of Anywhere, Alive",
+    "author": "Les Stroud",
+    "narrator": "Les Stroud",
+    "duration": "8h 57m",
+    "durationMinutes": 537,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Survival psychology",
+      "Shelter building",
+      "Fire starting",
+      "Water purification",
+      "Emergency preparedness"
+    ],
+    "description": "The creator of Survivorman lays out his no-nonsense survival toolkit for forests, deserts, jungles and urban disasters, and clears up common myths along the way.",
+    "listenWhen": "You want survival skills taught by the guy who actually filmed himself alone in the wild.",
+    "listeningSuitability": [
+      "Audio Friendly",
+      "Companion PDF"
+    ],
+    "companionMaterials": "Audible says a supplemental PDF comes with this audiobook. Audible usually puts PDFs in his library next to the book.",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Survive-Audiobook/0062994115",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 33,
+    "title": "How to Stay Alive",
+    "subtitle": "The Ultimate Survival Guide for Any Situation",
+    "author": "Bear Grylls",
+    "narrator": "Ralph Lister",
+    "duration": "8h 5m",
+    "durationMinutes": 485,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Emergency preparedness",
+      "Shelter building",
+      "Fire starting",
+      "Navigation",
+      "Hiking"
+    ],
+    "description": "Bear Grylls runs through practical survival tactics from everyday trail problems like blisters to rare emergencies, in short, self-contained sections.",
+    "listenWhen": "You want quick, punchy survival lessons you can pick up and put down on a drive.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/How-to-Stay-Alive-Audiobook/B07DVXXX2G",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 34,
+    "title": "Bushcraft First Aid",
+    "subtitle": "A Field Guide to Wilderness Emergency Care",
+    "author": "Dave Canterbury & Jason A. Hunt",
+    "narrator": "Travis Tonn",
+    "duration": "5h 53m",
+    "durationMinutes": 353,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Wilderness first aid",
+      "Emergency preparedness",
+      "Bushcraft",
+      "Camping"
+    ],
+    "description": "Dealing with cuts, burns, breaks and head injuries far from help: what to pack, how to improvise dressings and slings, and how to keep a bad day from getting worse.",
+    "listenWhen": "You're planning a real trip into the backcountry and want to know what to do when someone gets hurt.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "A good primer, but no substitute for a hands-on wilderness first aid course.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Bushcraft-First-Aid-Audiobook/B0BW241TNM",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 35,
+    "title": "The Bushcraft Field Guide to Trapping, Gathering, and Cooking in the Wild",
+    "subtitle": "",
+    "author": "Dave Canterbury",
+    "narrator": "Travis Tonn",
+    "duration": "4h 58m",
+    "durationMinutes": 298,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Living off the land",
+      "Trapping",
+      "Foraging",
+      "Edible plants",
+      "Camp cooking"
+    ],
+    "description": "Canterbury's guide to finding food in the woods and cooking it over a fire: trapping, gathering wild plants, and camp cooking.",
+    "listenWhen": "You want to understand how people actually feed themselves out there, the part Alone makes look hardest.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "Trapping and hunting rules vary by state, so check Arkansas Game and Fish regulations before trying any of it.",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Bushcraft-Field-Guide-to-Trapping-Gathering-and-Cooking-in-the-Wild-Audiobook/B0BW1CNY3Q",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 36,
+    "title": "The Bushcraft Essentials Field Guide",
+    "subtitle": "The Basics You Need to Pack, Know, and Do to Survive in the Wild",
+    "author": "Dave Canterbury",
+    "narrator": "Travis Tonn",
+    "duration": "2h 37m",
+    "durationMinutes": 157,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Gear & packing",
+      "Camping",
+      "Navigation",
+      "Bushcraft"
+    ],
+    "description": "Canterbury's quick-reference version: what to pack, what to know and what to do, from setting up camp to first aid and navigation.",
+    "listenWhen": "You're packing for a first survival camping trip and want a fast checklist refresher.",
+    "listeningSuitability": [
+      "Audio Friendly"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/The-Bushcraft-Essentials-Field-Guide-Audiobook/B0B48CZWLX",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 37,
+    "title": "Surviving the Wild",
+    "subtitle": "Essential Bushcraft and First Aid Skills for Surviving the Great Outdoors",
+    "author": "Joshua Enyart",
+    "narrator": "Matthew Boston",
+    "duration": "7h 49m",
+    "durationMinutes": 469,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [
+      "Outdoor Living"
+    ],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Bushcraft",
+      "Wilderness first aid",
+      "Shelter building",
+      "Emergency preparedness"
+    ],
+    "description": "A former Army Ranger and Green Beret turned survival instructor lays out a step-by-step, systems-based approach to bushcraft and preparedness. Foreword by Dave Canterbury.",
+    "listenWhen": "You want a structured plan for survival skills from someone who teaches it full time.",
+    "listeningSuitability": [
+      "Visual Reference Helpful",
+      "Focused Listening"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/Surviving-the-Wild-Audiobook/1666104361",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  },
+  {
+    "id": 38,
+    "title": "100 Deadly Skills: Survival Edition",
+    "subtitle": "The SEAL Operative's Guide to Surviving in the Wild and Being Prepared for Any Disaster",
+    "author": "Clint Emerson",
+    "narrator": "Pete Simonelli",
+    "duration": "4h 46m",
+    "durationMinutes": 286,
+    "genre": "Wilderness & Survival",
+    "secondaryGenres": [],
+    "type": "Practical Guide",
+    "secondaryTypes": [],
+    "format": "Nonfiction",
+    "moods": [
+      "Learn a new skill"
+    ],
+    "tags": [
+      "Emergency preparedness",
+      "Navigation",
+      "Shelter building"
+    ],
+    "description": "A retired Navy SEAL adapts 100 field skills for civilians, from navigating in the wild to staying alive in a disaster.",
+    "listenWhen": "You want bite-sized, special-ops-flavored survival skills you can absorb a few at a time.",
+    "listeningSuitability": [
+      "Visual Reference Helpful"
+    ],
+    "companionMaterials": "",
+    "editionNote": "",
+    "note": "",
+    "cover": "",
+    "audibleUrl": "https://www.audible.com/pd/100-Deadly-Skills-Survival-Edition-Audiobook/B01LZNHANU",
+    "featured": false,
+    "dateAdded": "2026-12-14"
+  }
+]
