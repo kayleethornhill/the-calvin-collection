@@ -279,7 +279,7 @@
     "note": "",
     "cover": "",
     "audibleUrl": "https://www.audible.com/pd/Endurance-Audiobook/B002V9ZA6C",
-    "featured": true,
+    "featured": false,
     "dateAdded": "2026-12-14"
   },
   {
@@ -1485,7 +1485,7 @@
     "note": "",
     "cover": "",
     "audibleUrl": "https://www.audible.com/pd/100-Deadly-Skills-Survival-Edition-Audiobook/B01LZNHANU",
-    "featured": false,
+    "featured": true,
     "dateAdded": "2026-12-14"
   }
 ]
