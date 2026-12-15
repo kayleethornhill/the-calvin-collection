@@ -276,3 +276,11 @@ footer { text-align: center; padding: 24px; background: var(--forest); color: va
 .page-intro .intro { max-width: 620px; }
 .shelf .books { margin-top: 4px; }
 .back-link { text-align: center; margin: 36px 0 0; }
+
+/* ---------- Share button ---------- */
+.share-button {
+  margin-top: 12px; background: transparent; color: var(--cream);
+  border: 1px solid var(--brass); border-radius: 3px; padding: 8px 16px;
+  font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase;
+}
+.share-button:hover { background: #ffffff12; }

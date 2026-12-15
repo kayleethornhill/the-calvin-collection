@@ -392,3 +392,18 @@ fetch('books.json')
     const target = $('status') || $('picksStatus');
     if (target) target.textContent = 'Unable to load the collection. Open this site through a local web server (see README).';
   });
+
+/* ---------- Share button ---------- */
+// Uses the phone's own share sheet (Messages, etc.); falls back to copying the link.
+const SITE_URL = 'https://kayleethornhill.github.io/the-calvin-collection/';
+document.querySelectorAll('[data-share]').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const data = { title: 'The Calvin Collection', text: 'For the road, the woods, work, and everything in between.', url: SITE_URL };
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      await navigator.clipboard.writeText(SITE_URL);
+      btn.textContent = 'Link copied ✓';
+      setTimeout(() => { btn.textContent = 'Share this site ↗'; }, 2500);
+    } catch { /* share sheet closed */ }
+  });
+});
