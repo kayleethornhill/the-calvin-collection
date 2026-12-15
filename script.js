@@ -203,21 +203,14 @@ function bookCard(b) {
   return card;
 }
 
-/* ---------- Mini card (shelves) ---------- */
-function miniCard(b) {
-  return el('button', { cls: 'mini', attrs: { type: 'button' }, on: { click: () => showBook(b.id) } }, [
-    buildCover(b),
-    el('div', {}, [
-      el('div', { cls: 'meta', text: b.type }),
-      el('h3', { text: b.title }),
-      el('p', { text: b.author }),
-      el('p', { text: b.duration })
-    ])
-  ]);
-}
+/* ---------- Page detection ---------- */
+// index.html has the library; picks.html has the shelves.
+const onLibraryPage = () => !!$('books');
+const onPicksPage = () => !!$('featuredRow');
 
 /* ---------- Rendering ---------- */
 function renderLibrary() {
+  if (!onLibraryPage()) return;
   const shown = sorted(books.filter(matches));
   const box = $('books');
   box.replaceChildren(...shown.map(bookCard));
@@ -261,16 +254,21 @@ function renderLibrary() {
   document.querySelectorAll('.mood-card').forEach(m => m.setAttribute('aria-pressed', String(state.mood === m.dataset.mood)));
 }
 
+const RECENT_COUNT = 6;
 function renderShelves() {
+  if (!onPicksPage()) return;
   const featured = books.filter(b => b.featured);
-  $('featuredRow').replaceChildren(...featured.map(miniCard));
+  $('featuredRow').replaceChildren(...featured.map(bookCard));
   $('featured').hidden = !featured.length;
 
-  const recent = [...books].sort((x, y) => (y.dateAdded || '').localeCompare(x.dateAdded || '') || y.id - x.id).slice(0, 4);
-  $('recentRow').replaceChildren(...recent.map(miniCard));
+  const recent = [...books]
+    .sort((x, y) => (y.dateAdded || '').localeCompare(x.dateAdded || '') || y.id - x.id)
+    .slice(0, RECENT_COUNT);
+  $('recentRow').replaceChildren(...recent.map(bookCard));
 }
 
 function renderMoods() {
+  if (!$('moodGrid')) return;
   $('moodGrid').replaceChildren(...MOODS.map(m => {
     const n = books.filter(b => list(b.moods).includes(m.name)).length;
     return el('button', {
@@ -285,14 +283,17 @@ function renderMoods() {
   }));
 }
 
+// Re-render after saving/finishing/rating, keeping the scroll position
 function renderAll(focusId) {
   const y = window.scrollY;
   renderLibrary();
+  renderShelves();
   if (focusId != null) window.scrollTo({ top: y });
 }
 
 /* ---------- Actions ---------- */
 function syncControls() {
+  if (!onLibraryPage()) return;
   $('search').value = state.q; $('genre').value = state.genre; $('type').value = state.type;
   $('mood').value = state.mood; $('length').value = state.length; $('sort').value = state.sort;
 }
@@ -309,6 +310,8 @@ function chooseMood(name) {
   $('libraryTitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function setTag(t) {
+  // On the picks page, tags open the library filtered by that tag
+  if (!onLibraryPage()) { location.href = 'index.html?tag=' + encodeURIComponent(t) + '#library'; return; }
   state.tag = state.tag.toLowerCase() === t.toLowerCase() ? '' : t;
   renderLibrary();
   if (state.tag) $('library').scrollIntoView({ behavior: 'smooth' });
@@ -344,7 +347,7 @@ function pickForMe() {
 function fillSelect(id, values) {
   for (const v of values) $(id).append(el('option', { text: v, attrs: { value: v } }));
 }
-function wireControls() {
+function wireLibraryControls() {
   $('search').addEventListener('input', e => { state.q = e.target.value.toLowerCase().trim(); renderLibrary(); });
   for (const key of ['genre', 'type', 'mood', 'length', 'sort']) {
     $(key).addEventListener('change', e => { state[key] = e.target.value; renderLibrary(); });
@@ -354,25 +357,38 @@ function wireControls() {
     t.dataset.label = t.textContent.trim();
     t.addEventListener('click', () => { state.view = t.dataset.view; renderLibrary(); });
   });
-  $('navList').addEventListener('click', () => { state.view = 'saved'; renderLibrary(); });
-  $('random').addEventListener('click', pickForMe);
+  $('navList')?.addEventListener('click', () => { state.view = 'saved'; renderLibrary(); });
+  $('random')?.addEventListener('click', pickForMe);
+}
+
+// Lets other pages link in: index.html?view=saved, ?tag=Bushcraft, ?book=7
+function applyUrlParams() {
+  const params = new URLSearchParams(location.search);
+  if (params.get('view')) state.view = params.get('view');
+  if (params.get('tag')) state.tag = params.get('tag');
+  if (params.get('book')) { setTimeout(() => showBook(Number(params.get('book'))), 50); }
 }
 
 fetch('books.json')
   .then(r => { if (!r.ok) throw new Error('Could not load books'); return r.json(); })
   .then(data => {
     books = data;
-    const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a, b) => a.localeCompare(b));
-    fillSelect('genre', uniq(books.flatMap(allGenres)));
-    fillSelect('type', uniq(books.flatMap(allTypes)));
-    fillSelect('mood', MOODS.map(m => m.name));
-    wireControls();
-    // On phones, tuck the filter controls away so results show first
-    if (window.matchMedia('(max-width: 650px)').matches) $('filterPanel').open = false;
+    if (onLibraryPage()) {
+      const uniq = arr => [...new Set(arr.filter(Boolean))].sort((a, b) => a.localeCompare(b));
+      fillSelect('genre', uniq(books.flatMap(allGenres)));
+      fillSelect('type', uniq(books.flatMap(allTypes)));
+      fillSelect('mood', MOODS.map(m => m.name));
+      wireLibraryControls();
+      // On phones, tuck the filter controls away so results show first
+      if (window.matchMedia('(max-width: 650px)').matches) $('filterPanel').open = false;
+      applyUrlParams();
+    }
     renderMoods();
     renderShelves();
     renderLibrary();
+    if (onLibraryPage() && (state.tag || state.view !== 'all')) $('library').scrollIntoView();
   })
   .catch(() => {
-    $('status').textContent = 'Unable to load the collection. Open this site through a local web server (see README).';
+    const target = $('status') || $('picksStatus');
+    if (target) target.textContent = 'Unable to load the collection. Open this site through a local web server (see README).';
   });

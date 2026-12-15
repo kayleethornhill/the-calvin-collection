@@ -262,3 +262,17 @@ footer { text-align: center; padding: 24px; background: var(--forest); color: va
   .cover { width: 80px; min-width: 80px; height: 118px; font-size: 14px; }
   .book h3 { font-size: 24px; }
 }
+
+/* ---------- Kaylee's Picks page ---------- */
+.hero-link { margin: 18px 0 0; font-size: 14px; }
+.hero-link a { color: #e8d7b5; text-decoration: underline; text-underline-offset: 3px; }
+.site-header nav a[aria-current="page"] { color: var(--brass); }
+.page-intro {
+  background: radial-gradient(ellipse at 85% 20%, #344c3c, var(--forest) 65%);
+  color: var(--cream); padding: 70px 0 56px;
+}
+.page-intro .eyebrow { color: #d4bd91; }
+.page-intro h1 { font-size: clamp(48px, 8vw, 88px); margin: 14px 0 10px; font-weight: 500; letter-spacing: -1px; }
+.page-intro .intro { max-width: 620px; }
+.shelf .books { margin-top: 4px; }
+.back-link { text-align: center; margin: 36px 0 0; }

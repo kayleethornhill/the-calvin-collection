@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaylee's Picks · The Calvin Collection</title>
+  <meta name="theme-color" content="#162A22">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html">✧ THE CALVIN COLLECTION</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#moods">Moods</a>
+    <a href="index.html#library">Library</a>
+    <a href="picks.html" aria-current="page">Kaylee's Picks</a>
+    <a href="index.html?view=saved#library">My list</a>
+    <a href="index.html#note">From Kaylee</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-intro">
+    <div class="section-inner">
+      <p class="eyebrow">CURATED BY KAYLEE</p>
+      <h1>Kaylee's Picks.</h1>
+      <p class="intro">The ones I'd hand you first, plus whatever just landed on the shelf.</p>
+      <p id="picksStatus" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="shelf" id="featured">
+    <div class="section-inner">
+      <p class="eyebrow">KAYLEE'S PICKS</p>
+      <h2>Start here.</h2>
+      <div class="books" id="featuredRow"></div>
+    </div>
+  </section>
+
+  <section class="shelf shelf-alt" id="recent">
+    <div class="section-inner">
+      <p class="eyebrow">NEW ON THE SHELF</p>
+      <h2>Recently added by Kaylee.</h2>
+      <div class="books" id="recentRow"></div>
+      <p class="back-link"><a class="button" href="index.html#library">Browse the whole collection →</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>THE CALVIN COLLECTION · CHRISTMAS 2026</footer>
+
+</body>
+</html>
