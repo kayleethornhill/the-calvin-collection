@@ -84,6 +84,7 @@
     <div class="section-inner">
       <p class="eyebrow">THE LISTENING ROOM</p>
       <h2 id="libraryTitle">Find your next great listen.</h2>
+      <div id="moodBanner" class="mood-banner" hidden></div>
 
       <div class="view-tabs" role="tablist" aria-label="Which books to show">
         <button type="button" class="tab" data-view="all" aria-pressed="true">Whole collection</button>
@@ -91,6 +92,8 @@
         <button type="button" class="tab" data-view="finished" aria-pressed="false">Finished</button>
       </div>
 
+      <details class="filter-panel" id="filterPanel" open>
+      <summary>Search, filter &amp; sort</summary>
       <div class="filters">
         <input id="search" type="search" placeholder="Search titles, authors, genres, or topics" aria-label="Search audiobooks">
         <select id="genre" aria-label="Filter by genre"><option value="">All genres</option></select>
@@ -111,8 +114,9 @@
           <option value="recent">Recently added</option>
         </select>
       </div>
+      </details>
 
-      <div class="filter-status">
+      <div class="filter-status" id="results">
         <p id="status" aria-live="polite"></p>
         <div id="activeTag"></div>
         <button type="button" class="link-button" id="clearFilters" hidden>Clear all filters</button>

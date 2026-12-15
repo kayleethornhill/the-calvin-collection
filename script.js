@@ -227,8 +227,22 @@ function renderLibrary() {
       : state.view === 'finished' ? 'Nothing finished yet. Mark a book finished to rate it and keep a record.'
       : 'No audiobooks match those filters. Try clearing one.' }));
   }
-  $('status').textContent = shown.length ? `${shown.length} audiobook${shown.length === 1 ? '' : 's'}` : '';
-  $('libraryTitle').textContent = { all: 'Find your next great listen.', saved: 'Your listening list.', finished: 'Finished listens.' }[state.view];
+  const plural = n => `${n} audiobook${n === 1 ? '' : 's'}`;
+  $('status').textContent = !shown.length ? ''
+    : (filtersActive() || state.view !== 'all') ? `Showing ${shown.length} of ${books.length} audiobooks` : `All ${plural(shown.length)}`;
+
+  // Title + mood banner make it obvious which list is showing
+  const mood = MOODS.find(m => m.name === state.mood);
+  $('libraryTitle').textContent = mood && state.view === 'all' ? mood.name
+    : { all: 'Find your next great listen.', saved: 'Your listening list.', finished: 'Finished listens.' }[state.view];
+  $('moodBanner').hidden = !mood;
+  if (mood) {
+    $('moodBanner').replaceChildren(
+      el('p', { text: `${mood.blurb} ${plural(shown.length)} picked for this mood.` }),
+      el('button', { cls: 'link-button', text: '← Back to all moods', attrs: { type: 'button' }, on: { click: () => { state.mood = ''; syncControls(); renderLibrary(); $('moods').scrollIntoView({ behavior: 'smooth' }); } } }),
+      el('button', { cls: 'link-button', text: 'Show the whole collection', attrs: { type: 'button' }, on: { click: () => { resetFilters(); renderLibrary(); } } })
+    );
+  }
   $('clearFilters').hidden = !filtersActive();
   $('activeTag').replaceChildren(state.tag ? el('button', {
     cls: 'chip-active', text: `Tag: ${state.tag}  ✕`, attrs: { type: 'button', 'aria-label': `Remove tag filter ${state.tag}` },
@@ -292,7 +306,7 @@ function chooseMood(name) {
   state.view = 'all';
   state.mood = same ? '' : name;
   syncControls(); renderLibrary();
-  $('library').scrollIntoView({ behavior: 'smooth' });
+  $('libraryTitle').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 function setTag(t) {
   state.tag = state.tag.toLowerCase() === t.toLowerCase() ? '' : t;
@@ -353,6 +367,8 @@ fetch('books.json')
     fillSelect('type', uniq(books.flatMap(allTypes)));
     fillSelect('mood', MOODS.map(m => m.name));
     wireControls();
+    // On phones, tuck the filter controls away so results show first
+    if (window.matchMedia('(max-width: 650px)').matches) $('filterPanel').open = false;
     renderMoods();
     renderShelves();
     renderLibrary();

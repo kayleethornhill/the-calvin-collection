@@ -135,6 +135,17 @@ h2 { font-size: clamp(32px, 5vw, 48px); margin: 8px 0 28px; }
 .tab[aria-pressed="true"] { background: var(--hunter); border-color: var(--hunter); color: var(--cream); }
 .tab .count { opacity: .75; margin-left: 4px; }
 
+#libraryTitle { scroll-margin-top: 80px; }
+.mood-banner {
+  margin: -12px 0 22px; padding: 14px 16px; background: #efe7d8;
+  border-left: 3px solid var(--brass); display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center;
+}
+.mood-banner p { margin: 0; flex: 1 1 100%; font-size: 15px; }
+.filter-panel > summary {
+  cursor: pointer; font-size: 14px; font-weight: 500; color: var(--navy);
+  padding: 10px 0; list-style-position: inside;
+}
+.filter-panel[open] > summary { margin-bottom: 8px; }
 .filters { display: grid; gap: 10px; grid-template-columns: 2fr repeat(5, minmax(0, 1fr)); }
 input, select {
   padding: 11px 12px; border: 1px solid #b6ad9b; background: var(--ivory);
@@ -240,7 +251,8 @@ footer { text-align: center; padding: 24px; background: var(--forest); color: va
   .filters input { grid-column: 1 / -1; }
 }
 @media (max-width: 650px) {
-  .site-header { padding: 14px 5%; }
+  .site-header { padding: 14px 5%; position: static; }
+  section, #libraryTitle { scroll-margin-top: 16px; }
   .site-header nav { gap: 14px; font-size: 13px; }
   .hero { padding: 64px 6%; min-height: 520px; }
   .landscape { width: 100%; opacity: .22; }
